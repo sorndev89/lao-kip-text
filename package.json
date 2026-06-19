@@ -1,0 +1,55 @@
+{
+  "name": "lao-kip-text",
+  "version": "1.0.1",
+  "description": "Convert numbers to Lao Kip text representation",
+  "type": "module",
+  "main": "./dist/lao-kip-text.cjs",
+  "module": "./dist/lao-kip-text.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/lao-kip-text.js",
+      "require": "./dist/lao-kip-text.cjs"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "import": "./dist/lao-kip-text-vue.js",
+      "require": "./dist/lao-kip-text-vue.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "lint": "eslint src --ext .ts,.vue",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "lao",
+    "kip",
+    "number",
+    "text",
+    "vue"
+  ],
+  "author": "SornDev",
+  "license": "ISC",
+  "dependencies": {
+    "vue": "^3.4.31"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "@vitejs/plugin-vue": "^5.0.5",
+    "eslint": "^8.57.0",
+    "eslint-plugin-vue": "^9.0.0",
+    "typescript": "^5.5.0",
+    "vite": "^5.3.3",
+    "vite-plugin-dts": "^4.0.0",
+    "vitest": "^2.0.0",
+    "vue-tsc": "^2.0.0"
+  }
+}

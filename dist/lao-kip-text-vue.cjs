@@ -1,0 +1,1 @@
+"use strict";Object.defineProperties(exports,{__esModule:{value:!0},[Symbol.toStringTag]:{value:"Module"}});const e=require("vue"),n=require("./lao-kip-text.cjs"),r=e.defineComponent({__name:"KipText",props:{number:{}},setup(o){return(t,u)=>(e.openBlock(),e.createElementBlock("span",null,e.toDisplayString(e.unref(n.numberToKipText)(t.number)),1))}});exports.default=r;
